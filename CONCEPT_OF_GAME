@@ -1,0 +1,24 @@
+##Python concepts used
+
+random-- Generate random number
+Variables--	Store number and attempts
+input()--	Get user guess
+while loop-- Repeat the game
+if-elif-else-- Check the guess
+break-- Stop when user wins
+
+#How does the game work?
+- Computer generates a random number between 1 and 100.
+- You enter your guessed number.
+- If your guess is too high, it shows Too High!.
+- If your guess is too low, it shows Too Low!.
+- If you guess correctly, you win!
+
+#Understand the new features
+Code	Purpose
+max_attempts = 10	Limits guesses to 10
+attempts += 1	Counts each guess
+while attempts < max_attempts	Controls attempts
+else	Displays game-over message
+play_again	Asks to restart
+break	Ends the game
